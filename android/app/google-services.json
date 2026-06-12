@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "102111075122",
+    "project_id": "auto-resq-app",
+    "storage_bucket": "auto-resq-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102111075122:android:92651572381fd8710b952b",
+        "android_client_info": {
+          "package_name": "com.example.auto_risk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMHkWJn7w93QBARvxJpXySFHrDqgqrCHM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
